@@ -1,5 +1,11 @@
 # puce-system · 中职公共基础课普测学习答题系统
 
+[![CI](https://github.com/wwwlllccc0909/puce-system/actions/workflows/ci.yml/badge.svg)](https://github.com/wwwlllccc0909/puce-system/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/wwwlllccc0909/puce-system?color=3D7A1C)](https://github.com/wwwlllccc0909/puce-system/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+> **English Summary:** An open-source full-stack exam & practice web platform built with **React 19, TypeScript, Vite 8, Tailwind CSS v4, Express, PostgreSQL, KaTeX, and Three.js**. It features a structured 120-minute / 200-point / 93-question exam blueprint, real-time draft auto-save with deadline-synced countdown, LaTeX math rendering, salted `scrypt` authentication with rate limiting & cloud score sync, and three switchable high-translucency **Liquid Glass** animated themes (Daytime Winter Snowfall, 3D Asteroid Belt with Shooting Stars, and Classic Light).
+
 基于 **React + TypeScript + Tailwind CSS + Express + PostgreSQL** 构建的全栈学习答题系统，内置 120 分钟 / 200 分 / 93 题标准试卷蓝图与六科目动态抽题判分机制，并提供三套高透液态玻璃（Liquid Glass）动态背景主题。
 
 ## 核心特性
